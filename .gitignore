@@ -3,3 +3,5 @@ import-api-keys.local.md
 library/
 postgres/
 .DS_Store
+cache/
+db-backups/
